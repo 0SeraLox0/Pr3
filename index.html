@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практическая работа 3 — 6 задач на DOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="page" class="page">
+    <header class="page-header">
+      <div>
+        <h1>Практическая работа 3</h1>
+        <p class="subtitle">6 задач на работу с DOM-элементами</p>
+      </div>
+
+      <!-- Задача 1: Переключатель темы -->
+      <button id="theme-toggle" class="btn btn-primary" type="button">Тёмная тема</button>
+    </header>
+
+    <main class="tasks-grid">
+      <!-- Задача 1 (описание) -->
+      <section class="task-card">
+        <h2>1. Переключатель темы</h2>
+        <p class="task-desc">
+          Кнопка «Тёмная тема» / «Светлая тема» в правом верхнем углу переключает тему всей страницы через <code>classList.toggle</code>.
+          Состояние темы хранится в переменной <code>isDarkTheme</code>.
+        </p>
+      </section>
+
+      <!-- Задача 2: Счётчик символов -->
+      <section class="task-card">
+        <h2>2. Счётчик символов в поле ввода</h2>
+        <label class="field-label" for="char-input">Введите текст:</label>
+        <input id="char-input" class="input" type="text" placeholder="Начните печатать...">
+        <p id="char-counter" class="counter">Введено: 0 / 100</p>
+      </section>
+
+      <!-- Задача 3: Список дел -->
+      <section class="task-card">
+        <h2>3. Список дел</h2>
+        <div class="inline-form">
+          <input id="todo-input" class="input" type="text" placeholder="Новая задача...">
+          <button id="todo-add" class="btn btn-primary" type="button">Добавить</button>
+        </div>
+        <p id="todo-hint" class="error-text" hidden>Введите текст задачи.</p>
+        <ul id="todo-list" class="todo-list"></ul>
+      </section>
+
+      <!-- Задача 4: Фильтр карточек по поиску -->
+      <section class="task-card">
+        <h2>4. Фильтр карточек по поиску</h2>
+        <input id="search-input" class="input" type="search" placeholder="Поиск фрукта...">
+        <div id="fruit-grid" class="fruit-grid">
+          <div class="fruit-card" data-name="Яблоко">Яблоко</div>
+          <div class="fruit-card" data-name="Банан">Банан</div>
+          <div class="fruit-card" data-name="Апельсин">Апельсин</div>
+          <div class="fruit-card" data-name="Груша">Груша</div>
+          <div class="fruit-card" data-name="Киви">Киви</div>
+          <div class="fruit-card" data-name="Манго">Манго</div>
+        </div>
+        <p id="search-empty" class="empty-text" hidden>Ничего не найдено.</p>
+      </section>
+
+      <!-- Задача 5: Галерея с увеличением -->
+      <section class="task-card task-card-wide">
+        <h2>5. Галерея с увеличением</h2>
+        <div class="gallery-layout">
+          <div id="thumbs-grid" class="thumbs-grid"></div>
+          <figure class="preview-box">
+            <img id="preview-img" src="" alt="Выбранное изображение">
+            <figcaption id="preview-caption" class="preview-caption"></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Задача 6: Форма с валидацией -->
+      <section class="task-card task-card-wide">
+        <h2>6. Форма с валидацией</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label class="field-label" for="name-input">Имя</label>
+            <input id="name-input" class="input" type="text" placeholder="Например, Анна">
+            <p id="name-error" class="error-text" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="field-label" for="email-input">Email</label>
+            <input id="email-input" class="input" type="email" placeholder="anna@example.com">
+            <p id="email-error" class="error-text" hidden></p>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Отправить</button>
+          <p id="form-success" class="success-text" hidden>Успешно</p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
